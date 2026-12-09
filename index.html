@@ -66,16 +66,16 @@ nav.main a:hover{color:var(--forest)}
 @keyframes floaty{from{margin-bottom:0}to{margin-bottom:12px}}
 .hero-caption{position:relative;z-index:4;background:var(--cream);padding:12px 20px 22px;font-size:.82rem;color:var(--muted);text-align:center}
 /* ---------- sections ---------- */
-section{padding:64px 0}
+section{padding:48px 0}
 .sec-head{max-width:720px;margin:0 auto 30px;text-align:center}
 .sec-head h2{font-size:clamp(1.7rem,4.4vw,2.5rem);font-weight:800;margin-top:10px}
-/* ---------- 2 · dor ---------- */
-.dor{padding:52px 0}
-.dor-frame{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 24px 54px rgba(11,53,32,.25);max-width:1020px;margin:0 auto}
-.dor-frame img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.dor-overlay{position:absolute;inset:0;background:linear-gradient(78deg,rgba(11,53,32,.82) 0%,rgba(11,53,32,.45) 46%,rgba(11,53,32,0) 72%);display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,5vw,56px);max-width:100%}
-.dor-overlay h2{color:#fff;font-size:clamp(1.55rem,4.4vw,2.5rem);font-weight:800;max-width:520px}
-.dor-overlay p{color:#EAF2E4;font-size:clamp(1rem,2.4vw,1.18rem);margin-top:14px;max-width:460px;font-weight:600}
+/* ---------- 2 · dor (composição tipográfica, sem foto — V5.3) ---------- */
+.dor{padding:40px 0;background:linear-gradient(168deg,var(--tint) 0%,#EFF4E9 58%,var(--cream) 100%);position:relative;overflow:hidden}
+.dor-mark{position:absolute;right:-64px;top:50%;transform:translateY(-50%);height:330px;width:auto;opacity:.08;pointer-events:none}
+.dor-inner{position:relative;max-width:840px}
+.dor-rule{width:58px;height:5px;border-radius:99px;background:var(--natural);margin-bottom:24px}
+.dor h2{font-size:clamp(2.05rem,6.2vw,3.5rem);font-weight:800;line-height:1.09;letter-spacing:-.018em;max-width:800px}
+.dor p{color:#3D4A41;font-size:clamp(1.02rem,2.5vw,1.22rem);margin-top:16px;max-width:540px;font-weight:600}
 /* ---------- 3 · filme ---------- */
 .film{background:linear-gradient(165deg,var(--deep) 0%,var(--deepest) 100%);color:#EAF2E4}
 .film .sec-head h2{color:#fff}
@@ -105,26 +105,7 @@ section{padding:64px 0}
 .bubble.trad{background:var(--cream);color:var(--ink);border-bottom-left-radius:6px;margin-left:auto;border-bottom-right-radius:6px;border-bottom-left-radius:16px;opacity:0;transform:translateY(10px);transition:opacity .8s ease .35s,transform .8s ease .35s}
 .trad-demo.in .bubble.trad{opacity:1;transform:none}
 .bubble .tag{display:block;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin-bottom:4px}
-/* ---------- 5 · planos ---------- */
-.plans{background:var(--tint)}
-.plans .from-line{text-align:center;font-size:clamp(1.05rem,2.6vw,1.25rem);color:#3D4A41;font-weight:700}
-.plans .from-price{text-align:center;font-size:clamp(2.2rem,6vw,3.2rem);font-weight:800;color:var(--deep);margin-top:4px}
-.plans .from-price small{font-size:.42em;font-weight:800;color:var(--natural)}
-.plan-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:920px;margin:36px auto 0}
-.plan-card{background:#fff;border-radius:var(--radius);padding:24px 22px;text-align:center;box-shadow:0 10px 24px rgba(11,53,32,.07)}
-.plan-card h3{font-size:1.08rem;font-weight:800}
-.plan-card .price{font-size:1.9rem;font-weight:800;color:var(--forest);margin-top:8px}
-.plan-card .price small{font-size:.45em;color:var(--muted);font-weight:700}
-.plans-all{max-width:920px;margin:22px auto 0;background:#fff;border:1px solid rgba(22,75,53,.1);border-radius:16px;padding:0 22px}
-.plans-all summary{cursor:pointer;font-weight:800;color:var(--deep);padding:18px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:1rem}
-.plans-all summary::-webkit-details-marker{display:none}
-.plans-all summary::after{content:"+";font-size:1.4rem;font-weight:600;color:var(--natural);flex:0 0 auto}
-.plans-all[open ] summary::after{content:"–"}
-.plans-table{width:100%;border-collapse:collapse;margin:2px 0 20px;font-size:.97rem}
-.plans-table td{padding:11px 6px;border-top:1px solid rgba(22,75,53,.09);color:#3D4A41}
-.plans-table td:last-child{text-align:right;font-weight:800;color:var(--deep);white-space:nowrap}
-.plans-note{text-align:center;color:var(--muted);margin-top:20px;font-size:.92rem}
-/* ---------- 6 · conversão / form ---------- */
+/* ---------- 5 · conversão / form ---------- */
 .final{background:linear-gradient(160deg,var(--deep) 0%,var(--deepest) 100%);color:#EAF2E4}
 .final .fin-lines{text-align:center;max-width:760px;margin:0 auto 8px}
 .final .fin-lines h2{color:#fff;font-size:clamp(1.8rem,5vw,2.7rem)}
@@ -149,7 +130,7 @@ section{padding:64px 0}
 .consent a{font-weight:700}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 /* ---------- faq (secundário) ---------- */
-.faq-sec{background:var(--cream-2);padding:56px 0}
+.faq-sec{background:var(--cream-2);padding:44px 0}
 .faq-sec .sec-head{margin-bottom:26px}
 .faq-sec .sec-head h2{font-size:clamp(1.35rem,3.4vw,1.8rem)}
 .faq-list{max-width:780px;margin:0 auto;display:grid;gap:10px}
@@ -182,7 +163,8 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
   .header-in{gap:8px;padding:0 14px}
   .lang button{padding:4px 7px;font-size:.7rem}
   header .btn.small{padding:8px 13px;min-height:36px;font-size:.82rem}
-  section{padding:44px 0}
+  section{padding:34px 0}
+  .faq-sec{padding:34px 0}
   .hero{padding-top:16px}
   .hero .brandmark{width:148px}
   .hero .slogan{margin-top:13px}
@@ -193,13 +175,11 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
   .phone.center{width:170px}
   .phone.left{left:14px;transform:rotate(-4deg)}
   .phone.right{right:14px;transform:rotate(4deg)}
-  .dor{padding:36px 0}
-  .dor-frame img{aspect-ratio:4/3.2;object-position:62% 50%}
+  .dor{padding:28px 0}
+  .dor-mark{height:210px;right:-52px;opacity:.06}
   .ben .shot img{height:204px}
-  .dor-overlay{background:linear-gradient(12deg,rgba(11,53,32,.88) 22%,rgba(11,53,32,.35) 62%,rgba(11,53,32,0) 88%);justify-content:flex-end}
   .ben-grid{grid-template-columns:1fr}
   .ben.wide{grid-column:span 1}
-  .plan-cards{grid-template-columns:1fr}
   .form-card{padding:28px 20px}
 }
 </style>
@@ -211,7 +191,6 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
     <a class="logo" href="#top" aria-label="MALYZ"><img src="assets/logo-horizontal-transp.png" alt="MALYZ" width="560" height="145"></a>
     <nav class="main">
       <a href="#beneficios" data-i18n="nav_benefits">Benefícios</a>
-      <a href="#planos" data-i18n="nav_plans">Planos</a>
       <a href="#faq" data-i18n="nav_faq">Perguntas frequentes</a>
     </nav>
     <div class="header-right">
@@ -244,15 +223,14 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
   <p class="hero-caption" data-i18n="hero_caption">Telas reais do aplicativo, com dados de uma empresa de demonstração.</p>
 </section>
 
-<!-- 2 · IDENTIFICAÇÃO EMOCIONAL -->
+<!-- 2 · IDENTIFICAÇÃO EMOCIONAL (composição tipográfica — V5.3) -->
 <section class="dor">
+  <img class="dor-mark" src="assets/symbol.png" alt="" aria-hidden="true" width="256" height="122">
   <div class="wrap">
-    <div class="dor-frame rv">
-      <img src="assets/foto-dor-v5.webp" srcset="assets/foto-dor-v5-828.webp 828w, assets/foto-dor-v5.webp 1600w" sizes="(max-width:640px) 100vw, 1020px" alt="Empresária de limpeza sentada à mesa, depois do trabalho, organizando a agenda em um caderno" width="1600" height="900" loading="lazy" data-i18n-alt="alt_dor">
-      <div class="dor-overlay">
-        <h2 data-i18n="dor_h2">Sua última faxina acabou. Seu trabalho não.</h2>
-        <p data-i18n="dor_p">Chega de administrar sua empresa pelo WhatsApp, cadernos e planilhas.</p>
-      </div>
+    <div class="dor-inner rv">
+      <div class="dor-rule" aria-hidden="true"></div>
+      <h2 data-i18n="dor_h2">Sua última faxina acabou. Seu trabalho não.</h2>
+      <p data-i18n="dor_p">Chega de administrar sua empresa pelo WhatsApp, cadernos e planilhas.</p>
     </div>
   </div>
 </section>
@@ -321,48 +299,7 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
   </div>
 </section>
 
-<!-- 5 · PLANOS -->
-<section class="plans" id="planos">
-  <div class="wrap">
-    <div class="sec-head rv" style="margin-bottom:18px">
-      <h2 data-i18n="plans_h2">Seu negócio cresce. O MALYZ cresce com você.</h2>
-    </div>
-    <p class="from-line rv" data-i18n="plans_from">Planos a partir de</p>
-    <p class="from-price rv">US$ 6,99<small data-i18n="per_month">/mês</small></p>
-    <div class="plan-cards">
-      <div class="plan-card rv">
-        <h3 data-i18n="pn1">Pessoal</h3>
-        <p class="price">US$ 6,99<small data-i18n="per_month">/mês</small></p>
-      </div>
-      <div class="plan-card rv">
-        <h3 data-i18n="pn2">Independente</h3>
-        <p class="price">US$ 14,99<small data-i18n="per_month">/mês</small></p>
-      </div>
-      <div class="plan-card rv">
-        <h3 data-i18n="pn3">Equipe · 1–5 helpers</h3>
-        <p class="price">US$ 24,99<small data-i18n="per_month">/mês</small></p>
-      </div>
-    </div>
-    <details class="plans-all rv">
-      <summary data-i18n="plans_all">Ver todos os planos</summary>
-      <table class="plans-table">
-        <tr><td data-i18n="pn1">Pessoal</td><td data-i18n="pr1">US$ 6,99/mês</td></tr>
-        <tr><td data-i18n="pn2">Independente</td><td data-i18n="pr2">US$ 14,99/mês</td></tr>
-        <tr><td data-i18n="pn3">Equipe · 1–5 helpers</td><td data-i18n="pr3">US$ 24,99/mês</td></tr>
-        <tr><td data-i18n="pn4">Equipe Plus · 6–10 helpers</td><td data-i18n="pr4">US$ 39,99/mês</td></tr>
-        <tr><td data-i18n="pn5">Business · 11–15 helpers</td><td data-i18n="pr5">US$ 49,99/mês</td></tr>
-        <tr><td data-i18n="pn6">Business Plus · 16–20 helpers</td><td data-i18n="pr6">US$ 69,99/mês</td></tr>
-        <tr><td data-i18n="pn7">Business Pro · 21–30 helpers</td><td data-i18n="pr7">US$ 89,99/mês</td></tr>
-        <tr><td data-i18n="pn8">Enterprise · 31–40 helpers</td><td data-i18n="pr8">US$ 119,99/mês</td></tr>
-        <tr><td data-i18n="pn9">Enterprise Plus · 41–50 helpers</td><td data-i18n="pr9">US$ 149,99/mês</td></tr>
-        <tr><td data-i18n="pn10">Corporate · 51+ helpers</td><td data-i18n="pr10">Sob consulta</td></tr>
-      </table>
-    </details>
-    <p class="plans-note rv" data-i18n="plans_note">Preços em dólar (USD). Entrar na lista de espera é gratuito e não pede cartão.</p>
-  </div>
-</section>
-
-<!-- 6 · CONVERSÃO FINAL -->
+<!-- 5 · CONVERSÃO FINAL -->
 <section class="final" id="cadastro">
   <div class="wrap">
     <div class="fin-lines rv">
@@ -449,7 +386,7 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
       <details class="rv"><summary data-i18n="q3">O MALYZ funciona em português?</summary><p data-i18n="a3">Sim. O aplicativo inteiro funciona em português, inglês e espanhol.</p></details>
       <details class="rv"><summary data-i18n="q4">Preciso falar inglês para usar?</summary><p data-i18n="a4">Não. Você usa o MALYZ no seu idioma, do cadastro ao fechamento da semana.</p></details>
       <details class="rv"><summary data-i18n="q5">Funciona em iPhone e Android?</summary><p data-i18n="a5">Sim. O MALYZ foi feito para o celular e funciona em iPhone e Android.</p></details>
-      <details class="rv"><summary data-i18n="q6">Quanto custa?</summary><p data-i18n="a6">Os planos de lançamento estão na seção Planos deste site, a partir de US$ 6,99/mês. Entrar na lista de espera é gratuito e não pede cartão.</p></details>
+      <details class="rv"><summary data-i18n="q6">Quanto custa?</summary><p data-i18n="a6">Os planos serão anunciados no lançamento. Entrar na lista de espera é gratuito e não pede cartão.</p></details>
       <details class="rv"><summary data-i18n="q7">A lista de espera é gratuita?</summary><p data-i18n="a7">É gratuita e sem compromisso. E-mails de novidades só são enviados se você autorizar no cadastro.</p></details>
       <details class="rv"><summary data-i18n="q8">Quando poderei usar o MALYZ?</summary><p data-i18n="a8">Estamos preparando o lançamento. Quem estiver na lista de espera será avisado quando as vagas abrirem.</p></details>
       <details class="rv"><summary data-i18n="q9">Meus dados estão protegidos?</summary><p data-i18n="a9">Sim. Seus dados ficam na sua conta, com acesso controlado por função: cada pessoa da equipe vê apenas o que precisa. A helper, por exemplo, vê somente os próprios ganhos.</p></details>
@@ -468,7 +405,6 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
       <p style="margin-top:8px;font-size:.93rem" data-i18n="foot_tag">O aplicativo de gestão para empresas de limpeza.</p>
     </div>
     <nav class="foot-links">
-      <a href="#planos" data-i18n="nav_plans">Planos</a>
       <a href="#faq" data-i18n="nav_faq">Perguntas frequentes</a>
       <a href="privacy.html" data-i18n="foot_privacy">Privacidade</a>
       <a href="terms.html" data-i18n="foot_terms">Termos</a>
@@ -486,7 +422,7 @@ pt: {
   meta_title: "MALYZ — Where cleaners become CEOs.",
   meta_desc: "Você cuida das casas. O MALYZ cuida da organização da sua empresa. Entre na lista de espera gratuita.",
   og_locale: "pt_BR",
-  nav_benefits: "Benefícios", nav_plans: "Planos", nav_faq: "Perguntas frequentes",
+  nav_benefits: "Benefícios", nav_faq: "Perguntas frequentes",
   cta_short: "Entrar na lista",
   hero_support: "Você cuida das casas. O MALYZ cuida da organização da sua empresa.",
   cta_join: "Quero fazer parte",
@@ -504,14 +440,6 @@ pt: {
   demo_tag_o: "Original · English", demo_o: "Hi! Can we move Friday's cleaning to Saturday morning?",
   demo_tag_t: "Tradução · Português", demo_t: "Oi! Podemos mudar a faxina de sexta para sábado de manhã?",
   b_lucro: "Controle de lucros", b_lucro_p: "No fechamento da semana, o lucro da sua empresa — sem conta de cabeça.",
-  plans_h2: "Seu negócio cresce. O MALYZ cresce com você.", plans_from: "Planos a partir de", per_month: "/mês",
-  plans_all: "Ver todos os planos",
-  plans_note: "Preços em dólar (USD). Entrar na lista de espera é gratuito e não pede cartão.",
-  pn1: "Pessoal", pn2: "Independente", pn3: "Equipe · 1–5 helpers", pn4: "Equipe Plus · 6–10 helpers",
-  pn5: "Business · 11–15 helpers", pn6: "Business Plus · 16–20 helpers", pn7: "Business Pro · 21–30 helpers",
-  pn8: "Enterprise · 31–40 helpers", pn9: "Enterprise Plus · 41–50 helpers", pn10: "Corporate · 51+ helpers",
-  pr1: "US$ 6,99/mês", pr2: "US$ 14,99/mês", pr3: "US$ 24,99/mês", pr4: "US$ 39,99/mês", pr5: "US$ 49,99/mês",
-  pr6: "US$ 69,99/mês", pr7: "US$ 89,99/mês", pr8: "US$ 119,99/mês", pr9: "US$ 149,99/mês", pr10: "Sob consulta",
   fin_h2a: "Você já é uma empresária.", fin_h2b: "Está na hora de se sentir como uma.",
   form_title: "Faça parte do futuro das empresas de limpeza.", form_sub: "Cadastre-se para ser avisada do lançamento.",
   f_name: "Nome completo *", f_email: "E-mail *", f_lang: "Idioma preferido *", f_team: "Quantas pessoas trabalham com você? *",
@@ -533,7 +461,7 @@ pt: {
   q3: "O MALYZ funciona em português?", a3: "Sim. O aplicativo inteiro funciona em português, inglês e espanhol.",
   q4: "Preciso falar inglês para usar?", a4: "Não. Você usa o MALYZ no seu idioma, do cadastro ao fechamento da semana.",
   q5: "Funciona em iPhone e Android?", a5: "Sim. O MALYZ foi feito para o celular e funciona em iPhone e Android.",
-  q6: "Quanto custa?", a6: "Os planos de lançamento estão na seção Planos deste site, a partir de US$ 6,99/mês. Entrar na lista de espera é gratuito e não pede cartão.",
+  q6: "Quanto custa?", a6: "Os planos serão anunciados no lançamento. Entrar na lista de espera é gratuito e não pede cartão.",
   q7: "A lista de espera é gratuita?", a7: "É gratuita e sem compromisso. E-mails de novidades só são enviados se você autorizar no cadastro.",
   q8: "Quando poderei usar o MALYZ?", a8: "Estamos preparando o lançamento. Quem estiver na lista de espera será avisado quando as vagas abrirem.",
   q9: "Meus dados estão protegidos?", a9: "Sim. Seus dados ficam na sua conta, com acesso controlado por função: cada pessoa da equipe vê apenas o que precisa. A helper, por exemplo, vê somente os próprios ganhos.",
@@ -546,13 +474,12 @@ pt: {
   alt_money: "Tela de dinheiro do MALYZ com valores da equipe",
   alt_closing: "Fechamento guiado da semana no MALYZ, com ganhos por helper",
   alt_clients: "Central de avaliações do MALYZ, com as notas e os comentários das clientes",
-  alt_dor: "Empresária de limpeza sentada à mesa, depois do trabalho, organizando a agenda em um caderno",
 },
 en: {
   meta_title: "MALYZ — Where cleaners become CEOs.",
   meta_desc: "You take care of the homes. MALYZ takes care of organizing your company. Join the free waitlist.",
   og_locale: "en_US",
-  nav_benefits: "Benefits", nav_plans: "Plans", nav_faq: "FAQ",
+  nav_benefits: "Benefits", nav_faq: "FAQ",
   cta_short: "Join the list",
   hero_support: "You take care of the homes. MALYZ takes care of organizing your company.",
   cta_join: "Count me in",
@@ -570,14 +497,6 @@ en: {
   demo_tag_o: "Original · Português", demo_o: "Oi! Podemos mudar a faxina de sexta para sábado de manhã?",
   demo_tag_t: "Translation · English", demo_t: "Hi! Can we move Friday's cleaning to Saturday morning?",
   b_lucro: "Profit control", b_lucro_p: "At the weekly closing, your company's profit — no mental math.",
-  plans_h2: "Your business grows. MALYZ grows with you.", plans_from: "Plans from", per_month: "/mo",
-  plans_all: "See all plans",
-  plans_note: "Prices in USD. Joining the waitlist is free and doesn't ask for a card.",
-  pn1: "Personal", pn2: "Independent", pn3: "Team · 1–5 helpers", pn4: "Team Plus · 6–10 helpers",
-  pn5: "Business · 11–15 helpers", pn6: "Business Plus · 16–20 helpers", pn7: "Business Pro · 21–30 helpers",
-  pn8: "Enterprise · 31–40 helpers", pn9: "Enterprise Plus · 41–50 helpers", pn10: "Corporate · 51+ helpers",
-  pr1: "US$ 6.99/mo", pr2: "US$ 14.99/mo", pr3: "US$ 24.99/mo", pr4: "US$ 39.99/mo", pr5: "US$ 49.99/mo",
-  pr6: "US$ 69.99/mo", pr7: "US$ 89.99/mo", pr8: "US$ 119.99/mo", pr9: "US$ 149.99/mo", pr10: "Custom pricing",
   fin_h2a: "You are already a business owner.", fin_h2b: "It's time to feel like one.",
   form_title: "Be part of the future of cleaning companies.", form_sub: "Sign up to be notified at launch.",
   f_name: "Full name *", f_email: "Email address *", f_lang: "Preferred language *", f_team: "How many people work with you? *",
@@ -599,7 +518,7 @@ en: {
   q3: "Does MALYZ work in Portuguese?", a3: "Yes. The whole app works in Portuguese, English and Spanish.",
   q4: "Do I need to speak English to use it?", a4: "No. You use MALYZ in your own language, from signup to the weekly closing.",
   q5: "Does it work on iPhone and Android?", a5: "Yes. MALYZ was made for your phone and works on iPhone and Android.",
-  q6: "How much does it cost?", a6: "Launch plans are in the Plans section of this site, starting at US$ 6.99/month. Joining the waitlist is free and doesn't ask for a card.",
+  q6: "How much does it cost?", a6: "Plans will be announced at launch. Joining the waitlist is free and doesn't ask for a card.",
   q7: "Is the waitlist free?", a7: "It's free, with no commitment. News emails are only sent if you opt in at signup.",
   q8: "When will I be able to use MALYZ?", a8: "We're preparing the launch. Waitlist members will be notified when spots open.",
   q9: "Is my data protected?", a9: "Yes. Your data stays in your account, with role-based access: each team member sees only what they need. A helper, for example, sees only her own earnings.",
@@ -612,13 +531,12 @@ en: {
   alt_money: "MALYZ money screen with team amounts",
   alt_closing: "MALYZ guided weekly closing, with earnings per helper",
   alt_clients: "MALYZ reviews center, with client ratings and comments",
-  alt_dor: "Cleaning business owner seated at a table after work, organizing her schedule in a notebook",
 },
 es: {
   meta_title: "MALYZ — Where cleaners become CEOs.",
   meta_desc: "Tú cuidas las casas. MALYZ cuida la organización de tu empresa. Únete a la lista de espera gratuita.",
   og_locale: "es_US",
-  nav_benefits: "Beneficios", nav_plans: "Planes", nav_faq: "Preguntas frecuentes",
+  nav_benefits: "Beneficios", nav_faq: "Preguntas frecuentes",
   cta_short: "Entrar en la lista",
   hero_support: "Tú cuidas las casas. MALYZ cuida la organización de tu empresa.",
   cta_join: "Quiero ser parte",
@@ -636,14 +554,6 @@ es: {
   demo_tag_o: "Original · English", demo_o: "Hi! Can we move Friday's cleaning to Saturday morning?",
   demo_tag_t: "Traducción · Español", demo_t: "¡Hola! ¿Podemos cambiar la limpieza del viernes al sábado por la mañana?",
   b_lucro: "Control de ganancias", b_lucro_p: "En el cierre de la semana, la ganancia de tu empresa — sin cuentas de cabeza.",
-  plans_h2: "Tu negocio crece. MALYZ crece contigo.", plans_from: "Planes desde", per_month: "/mes",
-  plans_all: "Ver todos los planes",
-  plans_note: "Precios en dólares (USD). Entrar en la lista de espera es gratis y no pide tarjeta.",
-  pn1: "Personal", pn2: "Independiente", pn3: "Equipo · 1–5 helpers", pn4: "Equipo Plus · 6–10 helpers",
-  pn5: "Business · 11–15 helpers", pn6: "Business Plus · 16–20 helpers", pn7: "Business Pro · 21–30 helpers",
-  pn8: "Enterprise · 31–40 helpers", pn9: "Enterprise Plus · 41–50 helpers", pn10: "Corporate · 51+ helpers",
-  pr1: "US$ 6,99/mes", pr2: "US$ 14,99/mes", pr3: "US$ 24,99/mes", pr4: "US$ 39,99/mes", pr5: "US$ 49,99/mes",
-  pr6: "US$ 69,99/mes", pr7: "US$ 89,99/mes", pr8: "US$ 119,99/mes", pr9: "US$ 149,99/mes", pr10: "A consultar",
   fin_h2a: "Ya eres una empresaria.", fin_h2b: "Es hora de sentirte como una.",
   form_title: "Sé parte del futuro de las empresas de limpieza.", form_sub: "Regístrate para recibir el aviso del lanzamiento.",
   f_name: "Nombre completo *", f_email: "Correo electrónico *", f_lang: "Idioma preferido *", f_team: "¿Cuántas personas trabajan contigo? *",
@@ -665,7 +575,7 @@ es: {
   q3: "¿MALYZ funciona en portugués?", a3: "Sí. Toda la aplicación funciona en portugués, inglés y español.",
   q4: "¿Necesito hablar inglés para usarlo?", a4: "No. Usas MALYZ en tu idioma, desde el registro hasta el cierre de la semana.",
   q5: "¿Funciona en iPhone y Android?", a5: "Sí. MALYZ fue hecho para el celular y funciona en iPhone y Android.",
-  q6: "¿Cuánto cuesta?", a6: "Los planes de lanzamiento están en la sección Planes de este sitio, desde US$ 6,99/mes. Entrar en la lista de espera es gratis y no pide tarjeta.",
+  q6: "¿Cuánto cuesta?", a6: "Los planes se anunciarán en el lanzamiento. Entrar a la lista de espera es gratis y no pide tarjeta.",
   q7: "¿La lista de espera es gratuita?", a7: "Es gratuita y sin compromiso. Los correos de novedades solo se envían si lo autorizas en el registro.",
   q8: "¿Cuándo podré usar MALYZ?", a8: "Estamos preparando el lanzamiento. Avisaremos a quienes estén en la lista de espera cuando se abran los lugares.",
   q9: "¿Mis datos están protegidos?", a9: "Sí. Tus datos quedan en tu cuenta, con acceso controlado por función: cada persona del equipo ve solo lo que necesita. La helper, por ejemplo, ve solamente sus propias ganancias.",
@@ -678,7 +588,6 @@ es: {
   alt_money: "Pantalla de dinero de MALYZ con valores del equipo",
   alt_closing: "Cierre semanal guiado de MALYZ, con ganancias por helper",
   alt_clients: "Central de reseñas de MALYZ, con las calificaciones y comentarios de las clientas",
-  alt_dor: "Dueña de empresa de limpieza sentada a la mesa, después del trabajo, organizando su agenda en un cuaderno",
 }
 };
 const LANG_NAMES = { English: 'en', 'Português': 'pt', 'Español': 'es' };
