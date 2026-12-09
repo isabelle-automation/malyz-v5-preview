@@ -69,6 +69,7 @@ nav.main a:hover{color:var(--forest)}
 section{padding:48px 0}
 .sec-head{max-width:720px;margin:0 auto 30px;text-align:center}
 .sec-head h2{font-size:clamp(1.7rem,4.4vw,2.5rem);font-weight:800;margin-top:10px}
+.ben-lead{font-size:clamp(1.02rem,2.4vw,1.25rem);font-weight:600;opacity:.72;margin:0 0 2px}
 /* ---------- 2 · dor (composição tipográfica, sem foto — V5.3) ---------- */
 .dor{padding:40px 0;background:linear-gradient(168deg,var(--tint) 0%,#EFF4E9 58%,var(--cream) 100%);position:relative;overflow:hidden}
 .dor-mark{position:absolute;right:-64px;top:50%;transform:translateY(-50%);height:330px;width:auto;opacity:.08;pointer-events:none}
@@ -210,7 +211,7 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
   <div class="wrap">
     <img class="brandmark rv" src="assets/logo-horizontal-transp.png" alt="MALYZ" width="560" height="145">
     <h1 class="slogan rv">Where cleaners become CEOs.</h1>
-    <p class="support rv" data-i18n="hero_support">Você cuida das casas. O MALYZ cuida da organização da sua empresa.</p>
+    <p class="support rv" data-i18n="hero_support">Menos trabalho administrativo. Mais tempo. Mais controle. Mais liberdade.</p>
     <div class="cta-row rv">
       <a class="btn" href="#cadastro" data-cta="/cta/hero" data-i18n="cta_join">Quero fazer parte</a>
     </div>
@@ -254,46 +255,48 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
   </div>
 </section>
 
-<!-- 4 · SUA EMPRESA. EM UM SÓ LUGAR. -->
+<!-- 4 · BENEFÍCIOS -->
 <section id="beneficios">
   <div class="wrap">
     <div class="sec-head rv">
-      <h2 data-i18n="ben_h2">Sua empresa. Em um só lugar.</h2>
+      <p class="ben-lead" data-i18n="ben_lead1">Você começou limpando casas. E construiu uma empresa.</p>
+      <p class="ben-lead" data-i18n="ben_lead2">Agora, tenha o controle que merece.</p>
+      <h2 data-i18n="ben_h2">Tudo o que sua empresa precisa. Em um só lugar.</h2>
     </div>
     <div class="ben-grid">
       <article class="ben rv">
+        <div class="shot"><img src="assets/app-equipe.webp" alt="Gestão da equipe no MALYZ, com permissões por helper" width="810" height="1728" loading="lazy" data-i18n-alt="alt_team"></div>
+        <h3 data-i18n="b_team">Sua equipe, na mesma página.</h3>
+        <p data-i18n="b_team_p">Convite por e-mail, permissões por pessoa e o status de cada faxina — a caminho, chegou, em andamento — com check-in registrado, com consentimento.</p>
+      </article>
+      <article class="ben rv">
         <div class="shot"><img src="assets/app-agenda.webp" alt="Agenda do MALYZ com a semana organizada" width="780" height="1704" loading="lazy" data-i18n-alt="alt_agenda"></div>
-        <h3 data-i18n="b_agenda">Agenda</h3>
-        <p data-i18n="b_agenda_p">Toda a sua semana organizada em uma tela.</p>
+        <h3 data-i18n="b_agenda">Chega de confusão na agenda.</h3>
+        <p data-i18n="b_agenda_p">Organize suas faxinas, clientes e equipes.</p>
       </article>
       <article class="ben rv">
         <div class="shot"><img src="assets/app-dinheiro.webp" alt="Tela de dinheiro do MALYZ com valores da equipe" width="810" height="1728" loading="lazy" data-i18n-alt="alt_money"></div>
-        <h3 data-i18n="b_fin">Finanças</h3>
-        <p data-i18n="b_fin_p">O que entrou, o que falta receber e o que pagar à equipe.</p>
+        <h3 data-i18n="b_fin">Nunca mais esqueça uma cobrança.</h3>
+        <p data-i18n="b_fin_p">Saiba quem pagou e quem ainda deve.</p>
       </article>
       <article class="ben rv">
-        <div class="shot"><img src="assets/app-equipe.webp" alt="Gestão da equipe no MALYZ, com permissões por helper" width="810" height="1728" loading="lazy" data-i18n-alt="alt_team"></div>
-        <h3 data-i18n="b_team">Equipe</h3>
-        <p data-i18n="b_team_p">Cada pessoa sabe onde precisa estar — e o que pode ver.</p>
-      </article>
-      <article class="ben rv">
-        <div class="shot"><img src="assets/app-clientes.webp" alt="Central de avaliações do MALYZ, com as notas e os comentários das clientes" width="810" height="1728" loading="lazy" data-i18n-alt="alt_clients"></div>
-        <h3 data-i18n="b_cli">Clientes</h3>
-        <p data-i18n="b_cli_p">Suas clientes acompanham as próprias faxinas e avaliações.</p>
+        <div class="shot"><img src="assets/app-fechamento.webp" alt="Fechamento guiado da semana no MALYZ, com ganhos por helper" width="810" height="1180" loading="lazy" data-i18n-alt="alt_closing"></div>
+        <h3 data-i18n="b_lucro">Saiba quanto dinheiro realmente sobra.</h3>
+        <p data-i18n="b_lucro_p">Controle seus ganhos, despesas e lucros.</p>
       </article>
       <article class="ben wide rv">
         <span class="badge" data-i18n="trad_badge">Destaque</span>
-        <h3 data-i18n="b_trad">Tradução</h3>
-        <p data-i18n="b_trad_p">Mensagens da equipe e das clientes traduzidas no seu idioma, sob o texto original.</p>
+        <h3 data-i18n="b_trad">Idiomas não precisam ser um problema.</h3>
+        <p data-i18n="b_trad_p">Comunique-se com sua equipe com tradução integrada.</p>
         <div class="trad-demo" id="tradDemo" aria-hidden="true">
           <div class="bubble orig"><span class="tag" data-i18n="demo_tag_o">Original · English</span><span data-i18n="demo_o">Hi! Can we move Friday's cleaning to Saturday morning?</span></div>
           <div class="bubble trad"><span class="tag" data-i18n="demo_tag_t">Tradução · Português</span><span data-i18n="demo_t">Oi! Podemos mudar a faxina de sexta para sábado de manhã?</span></div>
         </div>
       </article>
       <article class="ben rv">
-        <div class="shot"><img src="assets/app-fechamento.webp" alt="Fechamento guiado da semana no MALYZ, com ganhos por helper" width="810" height="1180" loading="lazy" data-i18n-alt="alt_closing"></div>
-        <h3 data-i18n="b_lucro">Controle de lucros</h3>
-        <p data-i18n="b_lucro_p">No fechamento da semana, o lucro da sua empresa — sem conta de cabeça.</p>
+        <div class="shot"><img src="assets/app-clientes.webp" alt="Central de avaliações do MALYZ, com as notas e os comentários das clientes" width="810" height="1728" loading="lazy" data-i18n-alt="alt_clients"></div>
+        <h3 data-i18n="b_cli">Conquiste clientes que voltam.</h3>
+        <p data-i18n="b_cli_p">Acompanhe avaliações e cuide da sua reputação.</p>
       </article>
     </div>
   </div>
@@ -303,7 +306,7 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
 <section class="final" id="cadastro">
   <div class="wrap">
     <div class="fin-lines rv">
-      <h2><span data-i18n="fin_h2a">Você já é uma empresária.</span><br><span data-i18n="fin_h2b">Está na hora de se sentir como uma.</span></h2>
+      <h2><span data-i18n="fin_h2a">Menos preocupação. Mais liberdade.</span><br><span data-i18n="fin_h2b">Mais tempo para você, sua família e seus sonhos.</span></h2>
     </div>
     <div class="fin-brand rv">
       <img src="assets/logo-horizontal-white.png" alt="MALYZ" width="560" height="145">
@@ -322,16 +325,16 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
           <input type="email" id="fEmail" name="email" autocomplete="email" required placeholder="Seu e-mail">
         </div>
         <div class="field">
-          <label for="fLang" data-i18n="f_lang">Idioma preferido *</label>
-          <select id="fLang" name="language" required>
+          <label for="fLang" data-i18n="f_lang">Idioma preferido (opcional)</label>
+          <select id="fLang" name="language">
             <option value="English">English</option>
             <option value="Português" selected>Português</option>
             <option value="Español">Español</option>
           </select>
         </div>
         <div class="field">
-          <label for="fTeam" data-i18n="f_team">Quantas pessoas trabalham com você? *</label>
-          <select id="fTeam" name="team_size" required>
+          <label for="fTeam" data-i18n="f_team">Quantas pessoas trabalham com você? (Opcional)</label>
+          <select id="fTeam" name="team_size">
             <option value="" disabled selected data-i18n="f_team_ph">Quantas pessoas trabalham com você?</option>
             <option value="Solo (just me)" data-i18n="team_solo">Trabalho sozinha</option>
             <option value="1-5 helpers" data-i18n="team_15">1–5 helpers</option>
@@ -381,16 +384,11 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
       <h2 data-i18n="faq_h2">Perguntas frequentes</h2>
     </div>
     <div class="faq-list">
-      <details class="rv"><summary data-i18n="q1">Preciso ter uma equipe para usar o MALYZ?</summary><p data-i18n="a1">Não. O MALYZ foi feito para quem trabalha sozinha e para quem tem equipe. Na primeira utilização, você diz como trabalha e o aplicativo monta a sua experiência.</p></details>
-      <details class="rv"><summary data-i18n="q2">Posso usar trabalhando sozinha?</summary><p data-i18n="a2">Pode. Agenda, clientes e dinheiro funcionam para uma empresa de uma pessoa só — e continuam funcionando quando a sua equipe crescer.</p></details>
-      <details class="rv"><summary data-i18n="q3">O MALYZ funciona em português?</summary><p data-i18n="a3">Sim. O aplicativo inteiro funciona em português, inglês e espanhol.</p></details>
-      <details class="rv"><summary data-i18n="q4">Preciso falar inglês para usar?</summary><p data-i18n="a4">Não. Você usa o MALYZ no seu idioma, do cadastro ao fechamento da semana.</p></details>
-      <details class="rv"><summary data-i18n="q5">Funciona em iPhone e Android?</summary><p data-i18n="a5">Sim. O MALYZ foi feito para o celular e funciona em iPhone e Android.</p></details>
-      <details class="rv"><summary data-i18n="q6">Quanto custa?</summary><p data-i18n="a6">Os planos serão anunciados no lançamento. Entrar na lista de espera é gratuito e não pede cartão.</p></details>
-      <details class="rv"><summary data-i18n="q7">A lista de espera é gratuita?</summary><p data-i18n="a7">É gratuita e sem compromisso. E-mails de novidades só são enviados se você autorizar no cadastro.</p></details>
-      <details class="rv"><summary data-i18n="q8">Quando poderei usar o MALYZ?</summary><p data-i18n="a8">Estamos preparando o lançamento. Quem estiver na lista de espera será avisado quando as vagas abrirem.</p></details>
-      <details class="rv"><summary data-i18n="q9">Meus dados estão protegidos?</summary><p data-i18n="a9">Sim. Seus dados ficam na sua conta, com acesso controlado por função: cada pessoa da equipe vê apenas o que precisa. A helper, por exemplo, vê somente os próprios ganhos.</p></details>
-      <details class="rv"><summary data-i18n="q10">Preciso abandonar o WhatsApp?</summary><p data-i18n="a10">Não. O MALYZ organiza a sua operação; você continua falando com suas clientes como preferir. E as conversas dentro do MALYZ contam com tradução integrada.</p></details>
+      <details class="rv"><summary data-i18n="q1">Preciso ter uma equipe para usar o MALYZ?</summary><p data-i18n="a1">Não. O MALYZ foi feito para quem trabalha sozinha e para quem tem equipe: agenda, clientes e dinheiro funcionam para uma empresa de uma pessoa só — e continuam funcionando quando a sua equipe crescer. Na primeira utilização, você diz como trabalha e o aplicativo monta a sua experiência.</p></details>
+      <details class="rv"><summary data-i18n="q2">Quando poderei usar o MALYZ?</summary><p data-i18n="a2">Estamos preparando o lançamento. Quem estiver na lista de espera será avisado quando as vagas abrirem.</p></details>
+      <details class="rv"><summary data-i18n="q3">Quanto custa? A lista de espera é gratuita?</summary><p data-i18n="a3">Os planos serão anunciados no lançamento. Entrar na lista de espera é gratuito e não pede cartão. A lista é gratuita e sem compromisso — e-mails de novidades só são enviados se você autorizar no cadastro.</p></details>
+      <details class="rv"><summary data-i18n="q4">Funciona no meu celular e no meu idioma?</summary><p data-i18n="a4">Sim. O MALYZ foi feito para o celular e funciona em iPhone e Android. O aplicativo inteiro funciona em português, inglês e espanhol: você usa o MALYZ no seu idioma, do cadastro ao fechamento da semana, sem precisar falar inglês. E não precisa abandonar o WhatsApp — o MALYZ organiza a sua operação, você continua falando com suas clientes como preferir, e as conversas dentro do MALYZ contam com tradução integrada.</p></details>
+      <details class="rv"><summary data-i18n="q5">Meus dados estão protegidos?</summary><p data-i18n="a5">Sim. Seus dados ficam na sua conta, com acesso controlado por função: cada pessoa da equipe vê apenas o que precisa. A helper, por exemplo, vê somente os próprios ganhos.</p></details>
     </div>
   </div>
 </section>
@@ -424,25 +422,27 @@ pt: {
   og_locale: "pt_BR",
   nav_benefits: "Benefícios", nav_faq: "Perguntas frequentes",
   cta_short: "Entrar na lista",
-  hero_support: "Você cuida das casas. O MALYZ cuida da organização da sua empresa.",
+  hero_support: "Menos trabalho administrativo. Mais tempo. Mais controle. Mais liberdade.",
   cta_join: "Quero fazer parte",
   hero_caption: "Telas reais do aplicativo, com dados de uma empresa de demonstração.",
   dor_h2: "Sua última faxina acabou. Seu trabalho não.",
   dor_p: "Chega de administrar sua empresa pelo WhatsApp, cadernos e planilhas.",
   film_eyebrow: "Filme oficial · 60 segundos", film_h2: "Você construiu uma empresa.", film_play: "Assistir ao filme",
-  ben_h2: "Sua empresa. Em um só lugar.",
-  b_agenda: "Agenda", b_agenda_p: "Toda a sua semana organizada em uma tela.",
-  b_fin: "Finanças", b_fin_p: "O que entrou, o que falta receber e o que pagar à equipe.",
-  b_team: "Equipe", b_team_p: "Cada pessoa sabe onde precisa estar — e o que pode ver.",
-  b_cli: "Clientes", b_cli_p: "Suas clientes acompanham as próprias faxinas e avaliações.",
-  trad_badge: "Destaque", b_trad: "Tradução",
-  b_trad_p: "Mensagens da equipe e das clientes traduzidas no seu idioma, sob o texto original.",
+  ben_lead1: "Você começou limpando casas. E construiu uma empresa.",
+  ben_lead2: "Agora, tenha o controle que merece.",
+  ben_h2: "Tudo o que sua empresa precisa. Em um só lugar.",
+  b_agenda: "Chega de confusão na agenda.", b_agenda_p: "Organize suas faxinas, clientes e equipes.",
+  b_fin: "Nunca mais esqueça uma cobrança.", b_fin_p: "Saiba quem pagou e quem ainda deve.",
+  b_team: "Sua equipe, na mesma página.", b_team_p: "Convite por e-mail, permissões por pessoa e o status de cada faxina — a caminho, chegou, em andamento — com check-in registrado, com consentimento.",
+  b_cli: "Conquiste clientes que voltam.", b_cli_p: "Acompanhe avaliações e cuide da sua reputação.",
+  trad_badge: "Destaque", b_trad: "Idiomas não precisam ser um problema.",
+  b_trad_p: "Comunique-se com sua equipe com tradução integrada.",
   demo_tag_o: "Original · English", demo_o: "Hi! Can we move Friday's cleaning to Saturday morning?",
   demo_tag_t: "Tradução · Português", demo_t: "Oi! Podemos mudar a faxina de sexta para sábado de manhã?",
-  b_lucro: "Controle de lucros", b_lucro_p: "No fechamento da semana, o lucro da sua empresa — sem conta de cabeça.",
-  fin_h2a: "Você já é uma empresária.", fin_h2b: "Está na hora de se sentir como uma.",
+  b_lucro: "Saiba quanto dinheiro realmente sobra.", b_lucro_p: "Controle seus ganhos, despesas e lucros.",
+  fin_h2a: "Menos preocupação. Mais liberdade.", fin_h2b: "Mais tempo para você, sua família e seus sonhos.",
   form_title: "Faça parte do futuro das empresas de limpeza.", form_sub: "Cadastre-se para ser avisada do lançamento.",
-  f_name: "Nome completo *", f_email: "E-mail *", f_lang: "Idioma preferido *", f_team: "Quantas pessoas trabalham com você? *",
+  f_name: "Nome completo *", f_email: "E-mail *", f_lang: "Idioma preferido (opcional)", f_team: "Quantas pessoas trabalham com você? (Opcional)",
   f_team_ph: "Quantas pessoas trabalham com você?", team_solo: "Trabalho sozinha", team_15: "1–5 helpers", team_610: "6–10 helpers",
   team_1115: "11–15 helpers", team_1620: "16–20 helpers", team_2130: "21–30 helpers", team_30p: "Mais de 30 helpers",
   f_submit: "Entrar na lista de espera",
@@ -450,22 +450,17 @@ pt: {
   f_marketing: "Quero receber também ofertas e conteúdos para donas de empresas de limpeza. (Opcional)",
   wl_micro: "Só vamos te escrever sobre o lançamento do MALYZ. Nada de spam. Cancele quando quiser.", wl_free: "Lista de espera gratuita. Sem compromisso.",
   ph_name: "Seu nome", ph_email: "Seu e-mail",
-  err_fields: "Preenche nome, um e-mail válido, o tamanho da equipe e aceita receber os e-mails, por favor.", sending: "Enviando…",
+  err_fields: "Preenche nome, um e-mail válido e aceita receber os e-mails, por favor.", sending: "Enviando…",
   already_msg: "Você já está na lista! 💚 A gente te escreve no lançamento — não precisa se cadastrar de novo.",
   ok_msg: "Você entrou na lista! 🎉 Confere seu e-mail — acabamos de te mandar uma confirmação. Bem-vinda às MALYZ CEOs.",
   ok_msg_noemail: "Você entrou na lista! 🎉 Bem-vinda às MALYZ CEOs — a gente te escreve no lançamento.",
   err_msg: "Algo deu errado no envio. Tenta de novo — ou escreve pra gente em support@malyzapp.com.",
   faq_h2: "Perguntas frequentes",
-  q1: "Preciso ter uma equipe para usar o MALYZ?", a1: "Não. O MALYZ foi feito para quem trabalha sozinha e para quem tem equipe. Na primeira utilização, você diz como trabalha e o aplicativo monta a sua experiência.",
-  q2: "Posso usar trabalhando sozinha?", a2: "Pode. Agenda, clientes e dinheiro funcionam para uma empresa de uma pessoa só — e continuam funcionando quando a sua equipe crescer.",
-  q3: "O MALYZ funciona em português?", a3: "Sim. O aplicativo inteiro funciona em português, inglês e espanhol.",
-  q4: "Preciso falar inglês para usar?", a4: "Não. Você usa o MALYZ no seu idioma, do cadastro ao fechamento da semana.",
-  q5: "Funciona em iPhone e Android?", a5: "Sim. O MALYZ foi feito para o celular e funciona em iPhone e Android.",
-  q6: "Quanto custa?", a6: "Os planos serão anunciados no lançamento. Entrar na lista de espera é gratuito e não pede cartão.",
-  q7: "A lista de espera é gratuita?", a7: "É gratuita e sem compromisso. E-mails de novidades só são enviados se você autorizar no cadastro.",
-  q8: "Quando poderei usar o MALYZ?", a8: "Estamos preparando o lançamento. Quem estiver na lista de espera será avisado quando as vagas abrirem.",
-  q9: "Meus dados estão protegidos?", a9: "Sim. Seus dados ficam na sua conta, com acesso controlado por função: cada pessoa da equipe vê apenas o que precisa. A helper, por exemplo, vê somente os próprios ganhos.",
-  q10: "Preciso abandonar o WhatsApp?", a10: "Não. O MALYZ organiza a sua operação; você continua falando com suas clientes como preferir. E as conversas dentro do MALYZ contam com tradução integrada.",
+  q1: "Preciso ter uma equipe para usar o MALYZ?", a1: "Não. O MALYZ foi feito para quem trabalha sozinha e para quem tem equipe: agenda, clientes e dinheiro funcionam para uma empresa de uma pessoa só — e continuam funcionando quando a sua equipe crescer. Na primeira utilização, você diz como trabalha e o aplicativo monta a sua experiência.",
+  q2: "Quando poderei usar o MALYZ?", a2: "Estamos preparando o lançamento. Quem estiver na lista de espera será avisado quando as vagas abrirem.",
+  q3: "Quanto custa? A lista de espera é gratuita?", a3: "Os planos serão anunciados no lançamento. Entrar na lista de espera é gratuito e não pede cartão. A lista é gratuita e sem compromisso — e-mails de novidades só são enviados se você autorizar no cadastro.",
+  q4: "Funciona no meu celular e no meu idioma?", a4: "Sim. O MALYZ foi feito para o celular e funciona em iPhone e Android. O aplicativo inteiro funciona em português, inglês e espanhol: você usa o MALYZ no seu idioma, do cadastro ao fechamento da semana, sem precisar falar inglês. E não precisa abandonar o WhatsApp — o MALYZ organiza a sua operação, você continua falando com suas clientes como preferir, e as conversas dentro do MALYZ contam com tradução integrada.",
+  q5: "Meus dados estão protegidos?", a5: "Sim. Seus dados ficam na sua conta, com acesso controlado por função: cada pessoa da equipe vê apenas o que precisa. A helper, por exemplo, vê somente os próprios ganhos.",
   foot_tag: "O aplicativo de gestão para empresas de limpeza.", foot_privacy: "Privacidade", foot_terms: "Termos",
   foot_rights: "Todos os direitos reservados.", foot_made: "Feito para empresas de limpeza.",
   alt_home: "Tela inicial do MALYZ com a próxima faxina e a previsão da semana",
@@ -481,25 +476,27 @@ en: {
   og_locale: "en_US",
   nav_benefits: "Benefits", nav_faq: "FAQ",
   cta_short: "Join the list",
-  hero_support: "You take care of the homes. MALYZ takes care of organizing your company.",
+  hero_support: "Less admin work. More time. More control. More freedom.",
   cta_join: "Count me in",
   hero_caption: "Real app screens, with data from a demo company.",
   dor_h2: "Your last cleaning is done. Your work isn't.",
   dor_p: "No more running your company through WhatsApp, notebooks and spreadsheets.",
   film_eyebrow: "Official film · 60 seconds", film_h2: "You built a company.", film_play: "Watch the film",
-  ben_h2: "Your company. In one place.",
-  b_agenda: "Schedule", b_agenda_p: "Your whole week, organized on one screen.",
-  b_fin: "Finances", b_fin_p: "What came in, what's still to receive and what to pay your team.",
-  b_team: "Team", b_team_p: "Everyone knows where they need to be — and what they can see.",
-  b_cli: "Clients", b_cli_p: "Your clients follow their own cleanings and reviews.",
-  trad_badge: "Spotlight", b_trad: "Translation",
-  b_trad_p: "Team and client messages translated into your language, under the original text.",
+  ben_lead1: "You started by cleaning houses. And you built a company.",
+  ben_lead2: "Now take the control you deserve.",
+  ben_h2: "Everything your company needs. In one place.",
+  b_agenda: "No more schedule confusion.", b_agenda_p: "Organize your cleanings, clients and teams.",
+  b_fin: "Never forget a charge again.", b_fin_p: "Know who paid and who still owes.",
+  b_team: "Your team, on the same page.", b_team_p: "Email invites, permissions per person, and the status of every cleaning — on the way, arrived, in progress — with check-in recorded, with consent.",
+  b_cli: "Win clients who come back.", b_cli_p: "Track reviews and take care of your reputation.",
+  trad_badge: "Spotlight", b_trad: "Languages don't have to be a problem.",
+  b_trad_p: "Communicate with your team with built-in translation.",
   demo_tag_o: "Original · Português", demo_o: "Oi! Podemos mudar a faxina de sexta para sábado de manhã?",
   demo_tag_t: "Translation · English", demo_t: "Hi! Can we move Friday's cleaning to Saturday morning?",
-  b_lucro: "Profit control", b_lucro_p: "At the weekly closing, your company's profit — no mental math.",
-  fin_h2a: "You are already a business owner.", fin_h2b: "It's time to feel like one.",
+  b_lucro: "Know how much money is really left.", b_lucro_p: "Track your earnings, expenses and profits.",
+  fin_h2a: "Less worry. More freedom.", fin_h2b: "More time for you, your family and your dreams.",
   form_title: "Be part of the future of cleaning companies.", form_sub: "Sign up to be notified at launch.",
-  f_name: "Full name *", f_email: "Email address *", f_lang: "Preferred language *", f_team: "How many people work with you? *",
+  f_name: "Full name *", f_email: "Email address *", f_lang: "Preferred language (optional)", f_team: "How many people work with you? (Optional)",
   f_team_ph: "How many people work with you?", team_solo: "I work alone", team_15: "1–5 helpers", team_610: "6–10 helpers",
   team_1115: "11–15 helpers", team_1620: "16–20 helpers", team_2130: "21–30 helpers", team_30p: "30+ helpers",
   f_submit: "Join the waitlist",
@@ -507,22 +504,17 @@ en: {
   f_marketing: "Also send me offers and content for cleaning business owners. (Optional)",
   wl_micro: "We'll only email you about the MALYZ launch. No spam, ever. Unsubscribe anytime.", wl_free: "Free waitlist. No commitment.",
   ph_name: "Your name", ph_email: "Your email",
-  err_fields: "Please fill in your name, a valid email, your team size and the email consent.", sending: "Sending…",
+  err_fields: "Please fill in your name, a valid email and the email consent.", sending: "Sending…",
   already_msg: "You're already on the list! 💚 We'll write to you at launch — no need to sign up again.",
   ok_msg: "You're on the list! 🎉 Check your inbox — we just sent you a confirmation. Welcome to MALYZ CEOs.",
   ok_msg_noemail: "You're on the list! 🎉 Welcome to MALYZ CEOs — we'll write to you at launch.",
   err_msg: "Something went wrong while sending. Please try again — or write to us at support@malyzapp.com.",
   faq_h2: "Frequently asked questions",
-  q1: "Do I need a team to use MALYZ?", a1: "No. MALYZ was built for those who work alone and for those who have a team. On first use, you say how you work and the app builds your experience.",
-  q2: "Can I use it working alone?", a2: "Yes. Scheduling, clients and money work for a one-person company — and keep working as your team grows.",
-  q3: "Does MALYZ work in Portuguese?", a3: "Yes. The whole app works in Portuguese, English and Spanish.",
-  q4: "Do I need to speak English to use it?", a4: "No. You use MALYZ in your own language, from signup to the weekly closing.",
-  q5: "Does it work on iPhone and Android?", a5: "Yes. MALYZ was made for your phone and works on iPhone and Android.",
-  q6: "How much does it cost?", a6: "Plans will be announced at launch. Joining the waitlist is free and doesn't ask for a card.",
-  q7: "Is the waitlist free?", a7: "It's free, with no commitment. News emails are only sent if you opt in at signup.",
-  q8: "When will I be able to use MALYZ?", a8: "We're preparing the launch. Waitlist members will be notified when spots open.",
-  q9: "Is my data protected?", a9: "Yes. Your data stays in your account, with role-based access: each team member sees only what they need. A helper, for example, sees only her own earnings.",
-  q10: "Do I have to give up WhatsApp?", a10: "No. MALYZ organizes your operation; you keep talking to your clients however you prefer. And conversations inside MALYZ come with built-in translation.",
+  q1: "Do I need a team to use MALYZ?", a1: "No. MALYZ was built for those who work alone and for those who have a team: scheduling, clients and money work for a one-person company — and keep working as your team grows. On first use, you say how you work and the app builds your experience.",
+  q2: "When will I be able to use MALYZ?", a2: "We're preparing the launch. Waitlist members will be notified when spots open.",
+  q3: "How much does it cost? Is the waitlist free?", a3: "Plans will be announced at launch. Joining the waitlist is free and doesn't ask for a card. It's free, with no commitment — news emails are only sent if you opt in at signup.",
+  q4: "Does it work on my phone and in my language?", a4: "Yes. MALYZ was made for your phone and works on iPhone and Android. The whole app works in Portuguese, English and Spanish: you use MALYZ in your own language, from signup to the weekly closing, with no English needed. And you don't have to give up WhatsApp — MALYZ organizes your operation, you keep talking to your clients however you prefer, and conversations inside MALYZ come with built-in translation.",
+  q5: "Is my data protected?", a5: "Yes. Your data stays in your account, with role-based access: each team member sees only what they need. A helper, for example, sees only her own earnings.",
   foot_tag: "The management app for cleaning companies.", foot_privacy: "Privacy", foot_terms: "Terms",
   foot_rights: "All rights reserved.", foot_made: "Made for cleaning companies.",
   alt_home: "MALYZ home screen with the next cleaning and the week's forecast",
@@ -538,25 +530,27 @@ es: {
   og_locale: "es_US",
   nav_benefits: "Beneficios", nav_faq: "Preguntas frecuentes",
   cta_short: "Entrar en la lista",
-  hero_support: "Tú cuidas las casas. MALYZ cuida la organización de tu empresa.",
+  hero_support: "Menos trabajo administrativo. Más tiempo. Más control. Más libertad.",
   cta_join: "Quiero ser parte",
   hero_caption: "Pantallas reales de la aplicación, con datos de una empresa de demostración.",
   dor_h2: "Tu última limpieza terminó. Tu trabajo no.",
   dor_p: "Basta de administrar tu empresa por WhatsApp, cuadernos y hojas de cálculo.",
   film_eyebrow: "Película oficial · 60 segundos", film_h2: "Construiste una empresa.", film_play: "Ver la película",
-  ben_h2: "Tu empresa. En un solo lugar.",
-  b_agenda: "Agenda", b_agenda_p: "Toda tu semana organizada en una pantalla.",
-  b_fin: "Finanzas", b_fin_p: "Lo que entró, lo que falta por cobrar y lo que hay que pagar a tu equipo.",
-  b_team: "Equipo", b_team_p: "Cada persona sabe dónde tiene que estar — y qué puede ver.",
-  b_cli: "Clientas", b_cli_p: "Tus clientas siguen sus propias limpiezas y evaluaciones.",
-  trad_badge: "Destacado", b_trad: "Traducción",
-  b_trad_p: "Mensajes del equipo y de las clientas traducidos a tu idioma, mostrados debajo del texto original.",
+  ben_lead1: "Empezaste limpiando casas. Y construiste una empresa.",
+  ben_lead2: "Ahora ten el control que mereces.",
+  ben_h2: "Todo lo que tu empresa necesita. En un solo lugar.",
+  b_agenda: "Se acabó la confusión en la agenda.", b_agenda_p: "Organiza tus limpiezas, clientas y equipos.",
+  b_fin: "Nunca más olvides un cobro.", b_fin_p: "Sabe quién pagó y quién aún debe.",
+  b_team: "Tu equipo, en la misma página.", b_team_p: "Invitación por correo, permisos por persona y el estado de cada limpieza — en camino, llegó, en curso — con check-in registrado, con consentimiento.",
+  b_cli: "Conquista clientas que vuelven.", b_cli_p: "Sigue las evaluaciones y cuida tu reputación.",
+  trad_badge: "Destacado", b_trad: "Los idiomas no tienen por qué ser un problema.",
+  b_trad_p: "Comunícate con tu equipo con traducción integrada.",
   demo_tag_o: "Original · English", demo_o: "Hi! Can we move Friday's cleaning to Saturday morning?",
   demo_tag_t: "Traducción · Español", demo_t: "¡Hola! ¿Podemos cambiar la limpieza del viernes al sábado por la mañana?",
-  b_lucro: "Control de ganancias", b_lucro_p: "En el cierre de la semana, la ganancia de tu empresa — sin cuentas de cabeza.",
-  fin_h2a: "Ya eres una empresaria.", fin_h2b: "Es hora de sentirte como una.",
+  b_lucro: "Sabe cuánto dinero queda de verdad.", b_lucro_p: "Controla tus ingresos, gastos y beneficios.",
+  fin_h2a: "Menos preocupación. Más libertad.", fin_h2b: "Más tiempo para ti, tu familia y tus sueños.",
   form_title: "Sé parte del futuro de las empresas de limpieza.", form_sub: "Regístrate para recibir el aviso del lanzamiento.",
-  f_name: "Nombre completo *", f_email: "Correo electrónico *", f_lang: "Idioma preferido *", f_team: "¿Cuántas personas trabajan contigo? *",
+  f_name: "Nombre completo *", f_email: "Correo electrónico *", f_lang: "Idioma preferido (opcional)", f_team: "¿Cuántas personas trabajan contigo? (Opcional)",
   f_team_ph: "¿Cuántas personas trabajan contigo?", team_solo: "Trabajo sola", team_15: "1–5 helpers", team_610: "6–10 helpers",
   team_1115: "11–15 helpers", team_1620: "16–20 helpers", team_2130: "21–30 helpers", team_30p: "Más de 30 helpers",
   f_submit: "Entrar en la lista de espera",
@@ -564,22 +558,17 @@ es: {
   f_marketing: "También quiero recibir ofertas y contenido para dueñas de empresas de limpieza. (Opcional)",
   wl_micro: "Solo te escribiremos sobre el lanzamiento de MALYZ. Nada de spam. Cancela cuando quieras.", wl_free: "Lista de espera gratuita. Sin compromiso.",
   ph_name: "Tu nombre", ph_email: "Tu correo electrónico",
-  err_fields: "Completa tu nombre, un correo válido, el tamaño de tu equipo y acepta recibir los correos, por favor.", sending: "Enviando…",
+  err_fields: "Completa tu nombre, un correo válido y acepta recibir los correos, por favor.", sending: "Enviando…",
   already_msg: "¡Ya estás en la lista! 💚 Te escribimos en el lanzamiento — no necesitas registrarte de nuevo.",
   ok_msg: "¡Ya estás en la lista! 🎉 Revisa tu correo — te acabamos de enviar una confirmación. Bienvenida a MALYZ CEOs.",
   ok_msg_noemail: "¡Ya estás en la lista! 🎉 Bienvenida a MALYZ CEOs — te escribimos en el lanzamiento.",
   err_msg: "Algo salió mal en el envío. Inténtalo de nuevo — o escríbenos a support@malyzapp.com.",
   faq_h2: "Preguntas frecuentes",
-  q1: "¿Necesito tener un equipo para usar MALYZ?", a1: "No. MALYZ fue hecho para quien trabaja sola y para quien tiene equipo. En el primer uso, dices cómo trabajas y la aplicación arma tu experiencia.",
-  q2: "¿Puedo usarlo trabajando sola?", a2: "Sí. Agenda, clientas y dinero funcionan para una empresa de una sola persona — y siguen funcionando cuando tu equipo crezca.",
-  q3: "¿MALYZ funciona en portugués?", a3: "Sí. Toda la aplicación funciona en portugués, inglés y español.",
-  q4: "¿Necesito hablar inglés para usarlo?", a4: "No. Usas MALYZ en tu idioma, desde el registro hasta el cierre de la semana.",
-  q5: "¿Funciona en iPhone y Android?", a5: "Sí. MALYZ fue hecho para el celular y funciona en iPhone y Android.",
-  q6: "¿Cuánto cuesta?", a6: "Los planes se anunciarán en el lanzamiento. Entrar a la lista de espera es gratis y no pide tarjeta.",
-  q7: "¿La lista de espera es gratuita?", a7: "Es gratuita y sin compromiso. Los correos de novedades solo se envían si lo autorizas en el registro.",
-  q8: "¿Cuándo podré usar MALYZ?", a8: "Estamos preparando el lanzamiento. Avisaremos a quienes estén en la lista de espera cuando se abran los lugares.",
-  q9: "¿Mis datos están protegidos?", a9: "Sí. Tus datos quedan en tu cuenta, con acceso controlado por función: cada persona del equipo ve solo lo que necesita. La helper, por ejemplo, ve solamente sus propias ganancias.",
-  q10: "¿Tengo que dejar WhatsApp?", a10: "No. MALYZ organiza tu operación; tú sigues hablando con tus clientas como prefieras. Y las conversaciones dentro de MALYZ cuentan con traducción integrada.",
+  q1: "¿Necesito tener un equipo para usar MALYZ?", a1: "No. MALYZ fue hecho para quien trabaja sola y para quien tiene equipo: agenda, clientas y dinero funcionan para una empresa de una sola persona — y siguen funcionando cuando tu equipo crezca. En el primer uso, dices cómo trabajas y la aplicación arma tu experiencia.",
+  q2: "¿Cuándo podré usar MALYZ?", a2: "Estamos preparando el lanzamiento. Avisaremos a quienes estén en la lista de espera cuando se abran los lugares.",
+  q3: "¿Cuánto cuesta? ¿La lista de espera es gratuita?", a3: "Los planes se anunciarán en el lanzamiento. Entrar a la lista de espera es gratis y no pide tarjeta. Es gratuita y sin compromiso — los correos de novedades solo se envían si lo autorizas en el registro.",
+  q4: "¿Funciona en mi celular y en mi idioma?", a4: "Sí. MALYZ fue hecho para el celular y funciona en iPhone y Android. Toda la aplicación funciona en portugués, inglés y español: usas MALYZ en tu idioma, desde el registro hasta el cierre de la semana, sin necesitar hablar inglés. Y no tienes que dejar WhatsApp — MALYZ organiza tu operación, tú sigues hablando con tus clientas como prefieras, y las conversaciones dentro de MALYZ cuentan con traducción integrada.",
+  q5: "¿Mis datos están protegidos?", a5: "Sí. Tus datos quedan en tu cuenta, con acceso controlado por función: cada persona del equipo ve solo lo que necesita. La helper, por ejemplo, ve solamente sus propias ganancias.",
   foot_tag: "La aplicación de gestión para empresas de limpieza.", foot_privacy: "Privacidad", foot_terms: "Términos",
   foot_rights: "Todos los derechos reservados.", foot_made: "Hecho para empresas de limpieza.",
   alt_home: "Pantalla inicial de MALYZ con la próxima limpieza y la previsión de la semana",
@@ -715,7 +704,7 @@ document.getElementById('waitlistForm').addEventListener('submit', async functio
   const honey = document.querySelector('input[name="_honey"]').value;
   status.className = 'form-msg';
   if (honey) { return; } /* bot caiu no honeypot: silêncio */
-  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !team || !consent) {
+  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !consent) {
     status.textContent = d.err_fields;
     status.classList.add('err');
     return;
