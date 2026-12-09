@@ -51,26 +51,26 @@ nav.main a:hover{color:var(--forest)}
 .lang button{border:none;background:transparent;font:inherit;font-size:.74rem;font-weight:800;color:var(--muted);padding:5px 9px;border-radius:999px;cursor:pointer;letter-spacing:.02em}
 .lang button[aria-pressed="true"]{background:var(--forest);color:#fff}
 /* ---------- 1 · hero ---------- */
-.hero{background:radial-gradient(1100px 560px at 50% -80px,#DCE9D2 0%,var(--cream) 62%);padding:52px 0 0;text-align:center;overflow:hidden}
-.hero .brandmark{width:min(300px,68vw);margin:0 auto}
-.hero .slogan{font-size:clamp(1.9rem,6vw,3.3rem);font-weight:800;color:var(--deep);line-height:1.12;letter-spacing:-.015em;max-width:760px;margin:26px auto 0}
-.hero .support{font-size:clamp(1.05rem,2.6vw,1.3rem);color:#3D4A41;max-width:600px;margin:18px auto 0}
-.hero .cta-row{margin-top:28px}
+.hero{background:radial-gradient(1100px 560px at 50% -80px,#DCE9D2 0%,var(--cream) 62%);padding:30px 0 0;text-align:center;overflow:hidden}
+.hero .brandmark{width:min(196px,52vw);margin:0 auto}
+.hero .slogan{font-size:clamp(1.9rem,6vw,3.3rem);font-weight:800;color:var(--deep);line-height:1.12;letter-spacing:-.015em;max-width:760px;margin:18px auto 0}
+.hero .support{font-size:clamp(1.05rem,2.6vw,1.3rem);color:#3D4A41;max-width:600px;margin:13px auto 0}
+.hero .cta-row{margin-top:20px}
 .hero .cta-row .btn{font-size:1.06rem;padding:16px 34px}
-.showcase{position:relative;max-width:880px;margin:46px auto 0;height:480px}
-.phone{position:absolute;bottom:-46px;width:262px;border:6px solid #123B28;border-radius:38px;overflow:hidden;background:#fff;box-shadow:0 30px 60px rgba(11,53,32,.28)}
+.showcase{position:relative;max-width:880px;margin:30px auto 0;height:484px}
+.phone{position:absolute;bottom:0;width:208px;border:6px solid #123B28;border-radius:38px;overflow:hidden;background:#fff;box-shadow:0 30px 60px rgba(11,53,32,.28)}
 .phone img{width:100%;height:auto}
-.phone.center{left:50%;transform:translateX(-50%);width:288px;z-index:3;animation:floaty 7s ease-in-out infinite alternate}
-.phone.left{left:4%;transform:rotate(-6deg);z-index:2;animation:floaty 8s ease-in-out .8s infinite alternate}
-.phone.right{right:4%;transform:rotate(6deg);z-index:2;animation:floaty 9s ease-in-out 1.6s infinite alternate}
+.phone.center{left:50%;transform:translateX(-50%);width:252px;z-index:3;animation:floaty 7s ease-in-out infinite alternate}
+.phone.left{left:24px;transform:rotate(-5deg);z-index:2;animation:floaty 8s ease-in-out .8s infinite alternate}
+.phone.right{right:24px;transform:rotate(5deg);z-index:2;animation:floaty 9s ease-in-out 1.6s infinite alternate}
 @keyframes floaty{from{margin-bottom:0}to{margin-bottom:12px}}
-.hero-caption{position:relative;z-index:4;background:var(--cream);padding:14px 20px 30px;font-size:.82rem;color:var(--muted);text-align:center}
+.hero-caption{position:relative;z-index:4;background:var(--cream);padding:12px 20px 22px;font-size:.82rem;color:var(--muted);text-align:center}
 /* ---------- sections ---------- */
-section{padding:76px 0}
-.sec-head{max-width:720px;margin:0 auto 42px;text-align:center}
+section{padding:64px 0}
+.sec-head{max-width:720px;margin:0 auto 30px;text-align:center}
 .sec-head h2{font-size:clamp(1.7rem,4.4vw,2.5rem);font-weight:800;margin-top:10px}
 /* ---------- 2 · dor ---------- */
-.dor{padding:64px 0}
+.dor{padding:52px 0}
 .dor-frame{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 24px 54px rgba(11,53,32,.25);max-width:1020px;margin:0 auto}
 .dor-frame img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .dor-overlay{position:absolute;inset:0;background:linear-gradient(78deg,rgba(11,53,32,.82) 0%,rgba(11,53,32,.45) 46%,rgba(11,53,32,0) 72%);display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,5vw,56px);max-width:100%}
@@ -90,10 +90,10 @@ section{padding:76px 0}
 .film-play.hide{opacity:0;pointer-events:none;transition:opacity .3s ease}
 /* ---------- 4 · benefícios ---------- */
 .ben-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.ben{background:#fff;border:1px solid rgba(22,75,53,.09);border-radius:22px;padding:18px 18px 24px;box-shadow:0 10px 26px rgba(11,53,32,.06);display:flex;flex-direction:column}
-.ben .shot{border-radius:14px;overflow:hidden;background:var(--cream-2);aspect-ratio:4/4.1;display:flex;align-items:flex-start;justify-content:center}
-.ben .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
-.ben h3{font-size:1.22rem;font-weight:800;margin:18px 4px 6px}
+.ben{background:#fff;border:1px solid rgba(22,75,53,.09);border-radius:22px;padding:16px 16px 20px;box-shadow:0 10px 26px rgba(11,53,32,.06);display:flex;flex-direction:column}
+.ben .shot{border-radius:14px;overflow:hidden;background:var(--cream-2);display:flex;align-items:flex-end;justify-content:center;padding:14px 12px 0}
+.ben .shot img{width:auto;height:232px;max-width:100%;border-radius:10px 10px 0 0;box-shadow:0 8px 22px rgba(11,53,32,.14)}
+.ben h3{font-size:1.22rem;font-weight:800;margin:14px 4px 5px}
 .ben p{color:#3D4A41;font-size:.99rem;margin:0 4px}
 .ben.wide{grid-column:span 2;background:linear-gradient(150deg,var(--deep) 0%,var(--forest) 100%);color:#EAF2E4;border:none}
 .ben.wide h3{color:#fff}
@@ -111,7 +111,7 @@ section{padding:76px 0}
 .plans .from-price{text-align:center;font-size:clamp(2.2rem,6vw,3.2rem);font-weight:800;color:var(--deep);margin-top:4px}
 .plans .from-price small{font-size:.42em;font-weight:800;color:var(--natural)}
 .plan-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:920px;margin:36px auto 0}
-.plan-card{background:#fff;border-radius:var(--radius);padding:28px 24px;text-align:center;box-shadow:0 10px 24px rgba(11,53,32,.07)}
+.plan-card{background:#fff;border-radius:var(--radius);padding:24px 22px;text-align:center;box-shadow:0 10px 24px rgba(11,53,32,.07)}
 .plan-card h3{font-size:1.08rem;font-weight:800}
 .plan-card .price{font-size:1.9rem;font-weight:800;color:var(--forest);margin-top:8px}
 .plan-card .price small{font-size:.45em;color:var(--muted);font-weight:700}
@@ -182,15 +182,20 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
   .header-in{gap:8px;padding:0 14px}
   .lang button{padding:4px 7px;font-size:.7rem}
   header .btn.small{padding:8px 13px;min-height:36px;font-size:.82rem}
-  section{padding:54px 0}
-  .hero{padding-top:36px}
-  .showcase{height:400px;margin-top:34px}
-  .phone{width:172px;bottom:-30px;border-width:5px;border-radius:30px}
-  .phone.center{width:216px}
-  .phone.left{left:-14px}
-  .phone.right{right:-14px}
-  .dor{padding:44px 0}
-  .dor-frame img{aspect-ratio:4/4.6}
+  section{padding:44px 0}
+  .hero{padding-top:16px}
+  .hero .brandmark{width:148px}
+  .hero .slogan{margin-top:13px}
+  .hero .support{margin-top:9px}
+  .hero .cta-row{margin-top:15px}
+  .showcase{height:330px;margin-top:20px}
+  .phone{width:138px;bottom:0;border-width:5px;border-radius:30px}
+  .phone.center{width:170px}
+  .phone.left{left:14px;transform:rotate(-4deg)}
+  .phone.right{right:14px;transform:rotate(4deg)}
+  .dor{padding:36px 0}
+  .dor-frame img{aspect-ratio:4/3.2;object-position:62% 50%}
+  .ben .shot img{height:204px}
   .dor-overlay{background:linear-gradient(12deg,rgba(11,53,32,.88) 22%,rgba(11,53,32,.35) 62%,rgba(11,53,32,0) 88%);justify-content:flex-end}
   .ben-grid{grid-template-columns:1fr}
   .ben.wide{grid-column:span 1}
@@ -243,7 +248,7 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
 <section class="dor">
   <div class="wrap">
     <div class="dor-frame rv">
-      <img src="assets/foto-dor-v5.webp" alt="Empresária de limpeza descansando no sofá depois de um longo dia de trabalho" width="1600" height="900" loading="lazy" data-i18n-alt="alt_dor">
+      <img src="assets/foto-dor-v5.webp" srcset="assets/foto-dor-v5-828.webp 828w, assets/foto-dor-v5.webp 1600w" sizes="(max-width:640px) 100vw, 1020px" alt="Empresária de limpeza sentada à mesa, depois do trabalho, organizando a agenda em um caderno" width="1600" height="900" loading="lazy" data-i18n-alt="alt_dor">
       <div class="dor-overlay">
         <h2 data-i18n="dor_h2">Sua última faxina acabou. Seu trabalho não.</h2>
         <p data-i18n="dor_p">Chega de administrar sua empresa pelo WhatsApp, cadernos e planilhas.</p>
@@ -294,7 +299,7 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
         <p data-i18n="b_team_p">Cada pessoa sabe onde precisa estar — e o que pode ver.</p>
       </article>
       <article class="ben rv">
-        <div class="shot"><img src="assets/app-clientes.webp" alt="Portal da cliente do MALYZ com o histórico das faxinas" width="1205" height="820" loading="lazy" data-i18n-alt="alt_clients"></div>
+        <div class="shot"><img src="assets/app-clientes.webp" alt="Central de avaliações do MALYZ, com as notas e os comentários das clientes" width="810" height="1728" loading="lazy" data-i18n-alt="alt_clients"></div>
         <h3 data-i18n="b_cli">Clientes</h3>
         <p data-i18n="b_cli_p">Suas clientes acompanham as próprias faxinas e avaliações.</p>
       </article>
@@ -540,8 +545,8 @@ pt: {
   alt_team: "Gestão da equipe no MALYZ, com permissões por helper",
   alt_money: "Tela de dinheiro do MALYZ com valores da equipe",
   alt_closing: "Fechamento guiado da semana no MALYZ, com ganhos por helper",
-  alt_clients: "Portal da cliente do MALYZ com o histórico das faxinas",
-  alt_dor: "Empresária de limpeza descansando no sofá depois de um longo dia de trabalho",
+  alt_clients: "Central de avaliações do MALYZ, com as notas e os comentários das clientes",
+  alt_dor: "Empresária de limpeza sentada à mesa, depois do trabalho, organizando a agenda em um caderno",
 },
 en: {
   meta_title: "MALYZ — Where cleaners become CEOs.",
@@ -606,8 +611,8 @@ en: {
   alt_team: "MALYZ team management, with permissions per helper",
   alt_money: "MALYZ money screen with team amounts",
   alt_closing: "MALYZ guided weekly closing, with earnings per helper",
-  alt_clients: "MALYZ client portal with the cleaning history",
-  alt_dor: "Cleaning business owner resting on the couch after a long workday",
+  alt_clients: "MALYZ reviews center, with client ratings and comments",
+  alt_dor: "Cleaning business owner seated at a table after work, organizing her schedule in a notebook",
 },
 es: {
   meta_title: "MALYZ — Where cleaners become CEOs.",
@@ -672,8 +677,8 @@ es: {
   alt_team: "Gestión del equipo en MALYZ, con permisos por helper",
   alt_money: "Pantalla de dinero de MALYZ con valores del equipo",
   alt_closing: "Cierre semanal guiado de MALYZ, con ganancias por helper",
-  alt_clients: "Portal de la clienta de MALYZ con el historial de limpiezas",
-  alt_dor: "Dueña de empresa de limpieza descansando en el sofá después de un largo día de trabajo",
+  alt_clients: "Central de reseñas de MALYZ, con las calificaciones y comentarios de las clientas",
+  alt_dor: "Dueña de empresa de limpieza sentada a la mesa, después del trabajo, organizando su agenda en un cuaderno",
 }
 };
 const LANG_NAMES = { English: 'en', 'Português': 'pt', 'Español': 'es' };
